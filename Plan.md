@@ -1,5 +1,5 @@
-# Get Repo
-## Get changed files
+* Get Repo
+  * Get changed files
 ### Lint Changed Files
 #### Commit linted files
 # create signature
