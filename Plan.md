@@ -2,14 +2,14 @@
   * Get changed files
     * Lint Changed Files
       * Commit linted files
-# create signature
-# get commit message
-# fetch remotes
+* create signature
+* get commit message
+* fetch remotes
 
 After initial commit:
-# merge remote
-## merge master
-### push to origin
+* merge remote
+  * merge master
+    * push to origin
 
 
 To place:
