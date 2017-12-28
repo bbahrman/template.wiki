@@ -1,7 +1,7 @@
 * Get Repo
   * Get changed files
-### Lint Changed Files
-#### Commit linted files
+    * Lint Changed Files
+      * Commit linted files
 # create signature
 # get commit message
 # fetch remotes
